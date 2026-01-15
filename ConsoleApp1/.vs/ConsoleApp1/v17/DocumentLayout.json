@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|c:\\users\\vamsh\\csharp\\csharp_practice\\consoleapp1\\inheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|solutionrelative:inheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|c:\\users\\vamsh\\csharp\\csharp_practice\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|c:\\users\\vamsh\\csharp\\csharp_practice\\consoleapp1\\conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|solutionrelative:conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|c:\\users\\vamsh\\csharp\\csharp_practice\\consoleapp1\\methodoverloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40141E32-1C88-4849-A245-8486CCEDDCB2}|ConsoleApp1.csproj|solutionrelative:methodoverloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "conversion.cs",
+              "DocumentMoniker": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\conversion.cs",
+              "RelativeDocumentMoniker": "conversion.cs",
+              "ToolTip": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\conversion.cs",
+              "RelativeToolTip": "conversion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T03:26:23.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "methodoverloading.cs",
+              "DocumentMoniker": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\methodoverloading.cs",
+              "RelativeDocumentMoniker": "methodoverloading.cs",
+              "ToolTip": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\methodoverloading.cs",
+              "RelativeToolTip": "methodoverloading.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T03:05:59.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "inheritance.cs",
+              "DocumentMoniker": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\inheritance.cs",
+              "RelativeDocumentMoniker": "inheritance.cs",
+              "ToolTip": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\inheritance.cs",
+              "RelativeToolTip": "inheritance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T02:53:58.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vamsh\\csharp\\csharp_practice\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T02:37:12.556Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
